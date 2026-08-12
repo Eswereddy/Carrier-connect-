@@ -1,0 +1,24 @@
+# Dependencies
+node_modules/
+*/node_modules/
+
+# Environment variables (never commit real secrets)
+.env
+*/.env
+
+# Build output
+dist/
+build/
+*/dist/
+*/build/
+
+# Uploaded user files (resumes/avatars) - keep folder structure only
+career-connect-server/uploads/resumes/*
+career-connect-server/uploads/avatars/*
+!career-connect-server/uploads/resumes/.gitkeep
+!career-connect-server/uploads/avatars/.gitkeep
+
+# Logs / OS junk
+npm-debug.log*
+.DS_Store
+*.log
